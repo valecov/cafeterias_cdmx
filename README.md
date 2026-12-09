@@ -140,13 +140,10 @@ Abrir `salidas/real/mapa.html` en un navegador después de ejecutar la fase 6. E
 
 ## 6. Limitaciones y trabajo pendiente
 
-- La ausencia en el DENUE no equivale necesariamente al cierre de un negocio. La revisión humana de `muestra_manual.csv` sigue pendiente.
+- Se realizó una revisión manual de establecimientos mediante Google Street View para comprobar la consistencia del emparejamiento automatizado. Aunque en numerosos casos se encontraron coincidencias con la clasificación del algoritmo, las limitaciones de visibilidad y actualización temporal de las imágenes impidieron establecer una medida confiable de exactitud. Por ello, la revisión se utilizó únicamente como comprobación cualitativa.
 - La permanencia no mide rentabilidad; el modelo no incorpora directamente rentas comerciales ni flujo peatonal.
 - El periodo 2020–2025 incluye la pandemia y los establecimientos existentes pueden diferir de nuevas aperturas.
-- Los supuestos económicos de $300,000 de ganancia y $400,000 de pérdida son provisionales y carecen de fuente documentada.
 - La validación temporal con DENUE 2015 es opcional y no se debe reportar como realizada sin contar con sus resultados.
-- Es necesario verificar la incorporación del Censo y actualizar las métricas si se vuelve a ejecutar el proyecto con esa fuente.
-
 ## 7. Control de versiones
 
 El archivo `.gitignore` excluye `data/` y `salidas/`. Por ello, los datos y las salidas generadas localmente no necesariamente estarán disponibles al clonar el repositorio. Se recomienda no subir `.venv/` ni archivos de caché; cada usuario puede recrear el entorno con `requirements.txt`. Si se desea publicar resultados seleccionados, incorporarlos deliberadamente al repositorio o distribuirlos por separado.
